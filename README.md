@@ -6,7 +6,7 @@ The live site is [https://m2mstrategists.com](https://m2mstrategists.com). The w
 
 ## The paid audit
 
-From 1 October to 30 November 2026 the M2M Growth, AI & Exit Audit was free of charge. From 1 December 2026 the fee is £1,495 again, with the money-back guarantee. We'll email you an invoice for £1,495 payable by bank transfer. The audit booking button says "Request your Audit here" and goes to the contact page, which was already linked from the audit page. That destination is temporary, pending the portal paid path. The Client Portal button still goes to the portal login. Other portal links are unchanged.
+From 1 October to 30 November 2026 the M2M Growth, AI & Exit Audit was free of charge. From 1 December 2026 the fee is £1,495 again, with the money-back guarantee. We'll email you an invoice for £1,495 payable by bank transfer. The audit booking button says "Request your Audit here" and goes to the portal audit request page at https://portal.m2mstrategists.com/growth-ai-exit/request. It opens in a new tab, the same way as the Client Portal link. The Stripe checkout URL must not be used. The Client Portal button still goes to the portal login. Other portal links are unchanged.
 
 The short links in the `SOCIAL-SHORT-LINKS` block of `netlify.toml` stay. `/li` and `/x` are permanent short links for every LinkedIn and X post, and they are never removed. They 302 to the homepage:
 
@@ -54,7 +54,7 @@ Google Analytics 4, measurement ID `G-8XTQVTNBNF`, loads on every page from `js/
 
 `js/utm.js` loads on every page, including the article template. When a visit arrives with `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, or `utm_term`, the script keeps that first set for the browser tab in `sessionStorage`. It adds those parameters to every Calendly link and to portal sign-up and checkout links. It does not set a cookie, so the consent banner does not gate it. It does not change a link's path. Parameters already on a link, including GA4's `_gl` linker parameter, stay as they are. A visit with no UTM parameters leaves those hrefs unchanged. The Client Portal login link is not one of the decorated links.
 
-"Book a Call with Paul" links out to Calendly. The audit booking button goes to the contact page. The Client Portal button goes to the portal login. The portal's own pages are separate; this repository does not change them.
+"Book a Call with Paul" links out to Calendly. The audit booking button goes to https://portal.m2mstrategists.com/growth-ai-exit/request and opens in a new tab. The Client Portal button goes to the portal login. The portal's own pages are separate; this repository does not change them.
 
 ## Counting visits to /li and /x
 

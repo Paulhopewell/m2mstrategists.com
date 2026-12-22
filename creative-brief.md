@@ -12,9 +12,9 @@
 The Chairman has directed the website to follow the exact design system from the M2M Framework page:
 
 ### Typography
-- **Headings:** Playfair Display (serif, 400/600/700 weights + italic)
-- **Body:** DM Sans (sans-serif, 300/400/500 weights)
-- **Mono/UI:** DM Mono
+- **Headings:** Georgia (serif)
+- **Body / UI:** Inter (sans-serif), including form fields, the skip link, and audit accent lines
+- **Badge wordmark only:** Be Vietnam
 
 ### Colour Palette
 | Colour | Hex | Role |

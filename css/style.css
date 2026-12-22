@@ -265,6 +265,16 @@ a:hover { color: var(--brass); }
   margin-bottom: 48px;
 }
 
+.hero-quote {
+  color: var(--coral);
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: clamp(22px, 3vw, 36px);
+  margin-top: -24px;
+  margin-bottom: 40px;
+  line-height: 1.2;
+}
+
 .hero-cta {
   display: inline-flex;
   gap: 16px;
@@ -1770,9 +1780,36 @@ body.cookie-banner-open {
   padding-bottom: var(--cookie-banner-height, 72px);
 }
 
-/* the banner occupies the cue's home at the foot of the screen */
+/* Keep SCROLL visible. Lift it only when the hero foot would sit under the
+   cookie banner or below the fold; otherwise leave it in its normal place. */
 body.cookie-banner-open .hero-scroll-cue {
-  display: none;
+  bottom: max(
+    18px,
+    calc(100% - 100vh + 18px),
+    calc(100% - 100vh + var(--cookie-banner-height, 72px) + 8px)
+  );
+}
+/* Short laptop screens: that lift would otherwise park SCROLL on the hero buttons. */
+@media (min-width: 1061px) and (max-height: 820px) {
+  body.cookie-banner-open .hero { padding-top: 124px; }
+  body.cookie-banner-open .hero-subtitle { margin-bottom: 32px; }
+  body.cookie-banner-open .hero-quote { margin-bottom: 28px; }
+}
+@media (min-width: 1061px) and (max-height: 780px) {
+  body.cookie-banner-open .hero { padding-top: 118px; }
+  body.cookie-banner-open .hero h1 { margin-bottom: 18px; }
+  body.cookie-banner-open .hero-subtitle { margin-bottom: 24px; }
+  body.cookie-banner-open .hero-quote { margin-bottom: 18px; }
+}
+@media (min-width: 1061px) and (max-height: 740px) {
+  body.cookie-banner-open .hero { padding-top: 112px; }
+  body.cookie-banner-open .hero-tagline { margin-bottom: 8px; }
+  body.cookie-banner-open .hero h1 { margin-bottom: 14px; }
+  body.cookie-banner-open .hero-subtitle { margin-bottom: 18px; }
+  body.cookie-banner-open .hero-quote { margin-top: -12px; margin-bottom: 2px; }
+}
+@media (max-width: 700px) {
+  body.cookie-banner-open .hero-scroll-cue { display: none; }
 }
 
 @media (max-width: 640px) {

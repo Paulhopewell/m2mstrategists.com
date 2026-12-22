@@ -1382,7 +1382,6 @@ textarea.form-input {
 
   /* Type scales fluidly via clamp() in the base rules — no font-size overrides
      here, so headings never snap to a different size mid-resize. */
-  .hero { padding-bottom: 48px; }
   .hero h1 { margin-bottom: 20px; }
   .hero-subtitle { margin-bottom: 32px; }
   .hero-tagline { margin-bottom: 12px; }
@@ -1564,8 +1563,11 @@ textarea.form-input {
   gap: 8px;
   font-family: 'Inter', sans-serif;
   font-size: 10px;
-  font-weight: 500;
+  font-weight: 400;
   letter-spacing: 0.3em;
+  /* letter-spacing trails after the last letter, so pad the start to keep
+     SCROLL optically centred over the cue line */
+  padding-left: 0.3em;
   text-transform: uppercase;
   color: rgba(249, 247, 244, 0.65);
   text-decoration: none;
@@ -1588,6 +1590,7 @@ textarea.form-input {
 }
 /* phones scroll by instinct, and the stacked hero CTAs need the room */
 @media (max-width: 700px) {
+  .hero { padding-bottom: 48px; }
   .hero-scroll-cue { display: none; }
 }
 
@@ -1767,8 +1770,9 @@ body.cookie-banner-open {
   padding-bottom: var(--cookie-banner-height, 72px);
 }
 
+/* the banner occupies the cue's home at the foot of the screen */
 body.cookie-banner-open .hero-scroll-cue {
-  bottom: calc(18px + var(--cookie-banner-height, 72px));
+  display: none;
 }
 
 @media (max-width: 640px) {

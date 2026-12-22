@@ -14,7 +14,7 @@ The Chairman has directed the website to follow the exact design system from the
 ### Typography
 - **Headings:** Playfair Display (serif, 400/600/700 weights + italic)
 - **Body:** DM Sans (sans-serif, 300/400/500 weights)
-- **Mono/UI:** DM Mono
+- **UI / labels:** Inter (sans-serif)
 
 ### Colour Palette
 | Colour | Hex | Role |

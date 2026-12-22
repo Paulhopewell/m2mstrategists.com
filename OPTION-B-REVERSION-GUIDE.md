@@ -12,7 +12,7 @@
 |---------|---------------------|----------------------|
 | Heading font | Playfair Display (serif) | Verdana (sans-serif) |
 | Body font | DM Sans | Verdana |
-| Mono font | DM Mono | Courier New / monospace |
+| UI / label font | Inter | Courier New / monospace |
 | Primary colour | Coral #C25D45 | Rich Black #040406 |
 | Accent | Brass #806339 | Antique Brass #806339 |
 | Background | Cream #F9F7F4 | White #FFFFFF |
@@ -22,7 +22,7 @@
 | Dark sections | Near-Black #1A1A1A | Charcoal Blue #354054 |
 | Header bar | Near-Black with Coral accents | White with Rich Black text |
 | Button shape | Square-ish (4px radius) | Rounded (8px radius) |
-| Logo font | DM Mono | Verdana |
+| Logo font | Inter | Verdana |
 | Overall feel | Editorial, warm, literary | Corporate, clean, minimalist |
 
 ---

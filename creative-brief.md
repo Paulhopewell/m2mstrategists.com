@@ -12,9 +12,10 @@
 The Chairman has directed the website to follow the exact design system from the M2M Framework page:
 
 ### Typography
-- **Headings:** Playfair Display (serif, 400/600/700 weights + italic)
-- **Body:** DM Sans (sans-serif, 300/400/500 weights)
-- **UI / labels:** Inter (sans-serif)
+- **Headings:** Georgia (serif). Playfair Display remains in the font import but is unused on the live pages.
+- **Body / UI:** Inter (sans-serif)
+- **Badge wordmark only:** Be Vietnam
+- **Remaining DM Sans:** form fields, skip link, and a few audit accent lines
 
 ### Colour Palette
 | Colour | Hex | Role |

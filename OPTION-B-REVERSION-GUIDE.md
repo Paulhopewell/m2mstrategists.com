@@ -22,7 +22,7 @@
 | Dark sections | Near-Black #1A1A1A | Charcoal Blue #354054 |
 | Header bar | Near-Black with Coral accents | White with Rich Black text |
 | Button shape | Square-ish (4px radius) | Rounded (8px radius) |
-| Logo font | Inter | Verdana |
+| Logo font | Be Vietnam | Verdana |
 | Overall feel | Editorial, warm, literary | Corporate, clean, minimalist |
 
 ---

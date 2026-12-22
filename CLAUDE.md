@@ -12,7 +12,7 @@ When told "follow Option B" or "apply the brand guidelines", switch to:
 
 ## Design System (current — manual build)
 
-- **Fonts:** Playfair Display / Georgia (headings), Inter (body, labels, buttons, and UI text), DM Sans (some remaining form and accent styles)
+- **Fonts:** Georgia (headings), Inter (body, labels, buttons, and UI text), Be Vietnam (only the wordmark next to the header badge), DM Sans (some remaining form and accent styles). Playfair Display is still imported but unused on the live pages.
 - **Palette:** Coral #C25D45, Coral-text #AA513C (accessible text variant), Brass #806339, Near-Black #1A1A1A, Cream #F9F7F4
 - **Single CSS file:** `css/style.css` (~1,050 lines) — source of truth. Do not create additional stylesheets.
 - **Cache busting:** every page links `css/style.css?v=N`. **Bump `N` on all pages together** after any CSS change.
